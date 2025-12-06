@@ -1,0 +1,9 @@
+[
+    {
+        "paciente": "Maria Oliveira",
+        "medico": "Dr João",
+        "diagnostico": "Gripe forte",
+        "prescricao": "Dipirona 4x ao dia",
+        "data": "2025-11-15"
+    }
+]

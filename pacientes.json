@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "nome": "Maria Oliveira",
+        "cpf": "99988877766"
+    },
+    {
+        "id": 2,
+        "nome": "Teste Paciente",
+        "cpf": "12399977700"
+    },
+    {
+        "id": 3,
+        "nome": "João Silva",
+        "cpf": "12345678900"
+    },
+    {
+        "id": 4,
+        "nome": "Maria Oliveira",
+        "cpf": "12312312312"
+    }
+]

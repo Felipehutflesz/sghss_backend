@@ -1,0 +1,9 @@
+[
+    {
+        "paciente": "Maria Oliveira",
+        "medico": "Dr João",
+        "data": "2025-11-20",
+        "hora": "14:30",
+        "status": "agendado"
+    }
+]

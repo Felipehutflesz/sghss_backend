@@ -1,0 +1,14 @@
+[
+    {
+        "paciente": "João Silva",
+        "medico": "Dr Maria",
+        "especialidade": "Cardiologia",
+        "data": "2025-05-10 14:00"
+    },
+    {
+        "paciente": "João Silva",
+        "medico": "Dr Maria",
+        "especialidade": "Cardiologia",
+        "data": "2025-05-10 14:00"
+    }
+]
